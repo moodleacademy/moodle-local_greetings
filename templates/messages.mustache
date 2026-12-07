@@ -23,17 +23,19 @@
     {
     }
 }}
-<div class="box py-3 card-columns">
+<div class="row row-cols-1 row-cols-md-3 g-3 py-3">
 {{#messages}}
-    <div class="card" style="background: {{cardbackgroundcolor}}">
-        <div class="card-body">
-            <p class="card-text">{{message}}</p>
-            <p class="card-text">{{#str}} postedby, local_greetings, {{firstname}} {{/str}}</p>
-            <p class="card-text">
-                <small class="text-muted">
-                    {{#userdate}} {{timecreated}}, {{#str}} strftimedaydatetime, core_langconfig {{/str}} {{/userdate}}
-                </small>
-            </p>
+    <div class="col">
+        <div class="card h-100" style="background: {{cardbackgroundcolor}}">
+            <div class="card-body">
+                <p class="card-text">{{message}}</p>
+                <p class="card-text">{{#str}} postedby, local_greetings, {{firstname}} {{/str}}</p>
+                <p class="card-text">
+                    <small class="text-body-secondary">
+                        {{#userdate}} {{timecreated}}, {{#str}} strftimedaydatetime, core_langconfig {{/str}} {{/userdate}}
+                    </small>
+                </p>
+            </div>
             {{#candelete}}
                 <p class="card-footer text-center">
                     <a href="{{config.wwwroot}}/local/greetings/index.php?action=del&id={{id}}&sesskey={{config.sesskey}}">
