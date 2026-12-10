@@ -37,12 +37,10 @@ require_once($CFG->dirroot . '/local/greetings/lib.php');
  * @copyright   2022 Your name <your@email>
  * @license     https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
+#[\PHPUnit\Framework\Attributes\CoversFunction('local_greetings_get_greeting')]
 final class lib_test extends \advanced_testcase {
-
     /**
      * Test that null user returns correct greeting string.
-     *
-     * @covers ::local_greetings_get_greeting
      *
      * @return void
      */
@@ -57,8 +55,6 @@ final class lib_test extends \advanced_testcase {
 
     /**
      * Test that user with county='AU' returns correct greeting string.
-     *
-     * @covers ::local_greetings_get_greeting
      *
      * @return void
      */
@@ -77,12 +73,10 @@ final class lib_test extends \advanced_testcase {
     /**
      * Testing the translation of greeting messages.
      *
-     * @covers ::local_greetings_get_greeting
-     *
-     * @dataProvider local_greetings_get_greeting_provider
      * @param string|null $country User country
      * @param string $langstring Greetings message language string
      */
+    #[\PHPUnit\Framework\Attributes\DataProvider('local_greetings_get_greeting_provider')]
     public function test_local_greetings_get_greeting(?string $country, string $langstring): void {
         $user = null;
         if (!empty($country)) {
