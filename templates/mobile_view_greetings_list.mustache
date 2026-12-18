@@ -4,7 +4,7 @@
 <%#messages%>
 <ion-card>
   <ion-card-header>
-    <ion-card-subtitle>{{ <% timecreated %> | coreToLocaleString }}</ion-card-subtitle>
+    <ion-card-subtitle>{{ <% timecreated %> * 1000 | coreFormatDate }}</ion-card-subtitle>
     <ion-card-title><% message %></ion-card-title>
   </ion-card-header>
 
