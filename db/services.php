@@ -27,10 +27,9 @@ $functions = array(
     'local_greetings_add_greeting' => array(
         'classname' => 'local_greetings\external\add_greeting',
         'methodname' => 'execute',
-        'classpath' => 'local/greetings/classes/external/add_greeting.php',
         'description' => "Adds a greetings message.",
         'type' => 'write',
         'capabilities'  => 'local/greetings:postmessages',
-        'services' => array(MOODLE_OFFICIAL_MOBILE_SERVICE, 'local_mobile'),
+        'services' => array(MOODLE_OFFICIAL_MOBILE_SERVICE),
     ),
 );
