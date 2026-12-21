@@ -29,6 +29,7 @@ $string['allmessages'] = 'Greetings - All messages';
 $string['cannotaddgreeting'] = 'Sorry. You cannot post a greeting message.';
 $string['cannoteditmessage'] = 'You cannot edit this message';
 $string['editmessage'] = 'Edit message';
+$string['emptymessage'] = 'Message cannot be empty.';
 $string['entername'] = 'Enter name';
 $string['greetingloggedinuser'] = 'Greetings, {$a}.';
 $string['greetings'] = 'Greetings';
