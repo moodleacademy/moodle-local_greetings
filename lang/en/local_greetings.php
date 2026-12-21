@@ -49,3 +49,4 @@ $string['messagecardbgcolordesc'] = 'Background color of the message card';
 $string['greetings'] = 'Greetings';
 $string['hello'] = 'Hello World';
 $string['entername'] = 'Enter name';
+$string['emptymessage'] = 'Message cannot be empty.';
