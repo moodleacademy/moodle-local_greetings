@@ -27,5 +27,5 @@ defined('MOODLE_INTERNAL') || die();
 $plugin->component = 'local_greetings';
 $plugin->release = '0.1.0';
 $plugin->version = 2022031901;
-$plugin->requires = 2020061500;
+$plugin->requires = 2023042400; // Moodle 4.2, first release with core_external.
 $plugin->maturity = MATURITY_ALPHA;
