@@ -39,7 +39,7 @@ class lib_test extends \advanced_testcase {
      * @param string $langstring Greetings message language string
      */
     #[\PHPUnit\Framework\Attributes\DataProvider('local_greetings_get_greeting_provider')]
-    public function test_local_greetings_get_greeting(?string $country, string $langstring): string {
+    public function test_local_greetings_get_greeting(?string $country, string $langstring): void {
         $user = null;
         if (!empty($country)) {
             $this->resetAfterTest(true);
